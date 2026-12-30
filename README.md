@@ -6,7 +6,7 @@ This is a [Celbridge](https://www.celbridge.org) project. Celbridge is a free, o
 
 **Download Celbridge:** https://www.celbridge.org/download/
 
-![An orange and yellow fireball with dark smoke at its edges](screenshots/fireball_small.png)
+![screenshot of images being generated from Python console](screenshots/screenshot1.png)
 
 ## Quick start
 

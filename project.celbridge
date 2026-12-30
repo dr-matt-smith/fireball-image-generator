@@ -1,0 +1,29 @@
+[celbridge]
+celbridge-version = "1.11.0"
+features = { consoles = true, python = true }
+
+[celbridge.explorer]
+exclude = ["/project.celbridge", ".gitignore", ".DS_Store", "Thumbs.db", "desktop.ini", "__pycache__"]
+
+[celbridge.search]
+exclude = ["node_modules", "bin", "obj", "dist", ".venv", "__pycache__"]
+
+[[shortcut]]
+resource = "python.console"
+description = "Python console with the fireball scripts."
+icon = "bs-terminal"
+area = "bottom"
+open-on-load = true
+
+[[shortcut]]
+resource = "config/fireballs.xlsx"
+description = "Spreadsheet of fireball settings."
+icon = "bs-table"
+open-on-load = true
+
+[[shortcut]]
+resource = "README.md"
+description = "How to use this project."
+icon = "bs-book"
+area = "side"
+open-on-load = true

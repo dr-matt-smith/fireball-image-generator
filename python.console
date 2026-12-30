@@ -1,0 +1,21 @@
+[session]
+type = "python"
+
+[[session.trigger]]
+pattern = "config/fireballs.xlsx"
+command = "%run src/export_csv.py"
+
+[[session.shortcut]]
+label = "Export the spreadsheet to CSV"
+icon = "bs-table"
+text = "%run src/export_csv.py"
+
+[[session.shortcut]]
+label = "Make all fireballs"
+icon = "bs-play-fill"
+text = "%run src/make_fireballs.py"
+
+[[session.shortcut]]
+label = "Show the make_fireball.py settings"
+icon = "bs-question-circle"
+text = "%run src/make_fireball.py --help"
